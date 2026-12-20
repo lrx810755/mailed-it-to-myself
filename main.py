@@ -8,6 +8,7 @@ wrong person, and then had to open it alone.
 import os
 from pathlib import Path
 
+# 190 characters, inside the 200-character gate.
 EXCUSE = (
     "I set three alarms for Maya's March 4 birthday, bought her card "
     "at 6:12 p.m., sealed it with the good stamp, then mailed it to "
